@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --font-title: var(--font-playfair);
+  --font-body: var(--font-inter);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-title);
+}
+
+body {
+  font-family: var(--font-body);
+}
